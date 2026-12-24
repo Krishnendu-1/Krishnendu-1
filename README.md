@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Spiderman-intospiderverse.jpg" alt="Into the Spider-Verse Banner" width="100%" style="border-radius: 12px;" />
+  <img src="./spiderman-pic.jpg" alt="Into the Spider-Verse Banner" width="100%" style="border-radius: 12px;" />
 </div>
 
 <br/>
