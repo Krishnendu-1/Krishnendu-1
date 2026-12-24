@@ -1,10 +1,4 @@
 <div align="center">
-  <img src="./spiderman-pic.jpg" alt="Into the Spider-Verse Banner" width="100%" style="border-radius: 12px;" />
-</div>
-
-<br/>
-
-<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=E62429&center=true&vCenter=true&width=820&lines=ALRIGHT%2C+LET'S+DO+THIS+ONE+LAST+TIME...;HI+%F0%9F%91%8B%2C+I'M+KRISHNENDU+ROY.;SYSTEMS+RESEARCHER+%7C+AWS-DEVOPS+%26+BACKEND+ENGINEER;BUILDING+AUTONOMOUS+UAVs+%26+ZERO-DRIFT+CLOUD+SYSTEMS" alt="Typing SVG" />
   </a>
