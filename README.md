@@ -40,9 +40,6 @@ identity:
 - 👯 **Open to collaborating on:** Impactful open-source projects, cloud-native tooling, and research-driven autonomous systems / distributed networking
 - 🌱 **Exploring:** Advanced distributed systems, GPU/Edge AI inference, GPS-denied navigation, and Fall PhD research frontiers
 - 📫 **Reach me at:** [roykrishnendu.official@gmail.com](mailto:roykrishnendu.official@gmail.com)
-- 👨‍💻 **GitHub:** [https://github.com/Krishnendu-1](https://github.com/Krishnendu-1)
-- 🌐 **Portfolio:** [https://backendportfolio.framer.website/](https://backendportfolio.framer.website/)
-- 📄 **Resume:** [View Resume on Google Drive](https://drive.google.com/file/d/1-gMW8dbbCrLFUsJ8CLFYoHZdBsA2QDQq/view?usp=drive_link)
 - ⚡ **Fun fact:** *I once aimed to become a doctor, but ended up engineering medical-delivery rescue drones and scalable cloud systems instead 😄*
 
 ---
